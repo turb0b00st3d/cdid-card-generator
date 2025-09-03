@@ -1,25 +1,5 @@
-# Car Driving Indonaesia Fantasy Card Generator (derived from Top Drives)
+# CDID Fantasy Card Generator
 
-This is a personal generator fork for a fantasy card game.
+A web-based editor built with **React** and **Typescript** to create custom cards for the **CDID** Roblox game. Upload a car image, adjust the car stats, and export as high-quality PNG or JPG card.
 
-
-## Installation
-
-```bash
-git clone https://github.com/Jokairo/top-drives-card-generator.git
-cd top-drives-card-generator
-npm install
-npm run dev
-```
-
-Then open `http://localhost:3000` in your browser to view the app.
-
-## 🛠 Build
-
-```bash
-npm run build
-```
-
----
-
-⚠️ This project is a fork of .
+Credits to [Jokairo](https://github.com/Jokairo/top-drives-card-generator) for the original Top Drives Card Generator project which this is heavily based on.
